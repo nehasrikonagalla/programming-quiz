@@ -1,0 +1,22 @@
+const questions = [
+  { question: "1. What is a computer network?", options: ["Collection of interconnected computers", "Single PC", "Printer", "Monitor"], answer: "Collection of interconnected computers" },
+  { question: "2. What does LAN stand for?", options: ["Local Area Network", "Large Area Network", "Light Area Network", "Logical Access Network"], answer: "Local Area Network" },
+  { question: "3. What device connects different networks?", options: ["Router", "Switch", "Hub", "Repeater"], answer: "Router" },
+  { question: "4. IP address stands for?", options: ["Internet Protocol", "Internal Program", "Input Port", "Internet Provider"], answer: "Internet Protocol" },
+  { question: "5. What is the purpose of DNS?", options: ["Resolve domain to IP", "Send emails", "Secure site", "Compress data"], answer: "Resolve domain to IP" },
+  { question: "6. What protocol is used for web?", options: ["HTTP", "FTP", "SMTP", "POP3"], answer: "HTTP" },
+  { question: "7. Which layer does IP work on?", options: ["Network", "Transport", "Data Link", "Application"], answer: "Network" },
+  { question: "8. What is a MAC address?", options: ["Hardware address", "Software ID", "Protocol", "Password"], answer: "Hardware address" },
+  { question: "9. What is full form of TCP?", options: ["Transmission Control Protocol", "Transfer Content Package", "Traffic Control Path", "Trusted Communication Protocol"], answer: "Transmission Control Protocol" },
+  { question: "10. SMTP is used for?", options: ["Email sending", "Web browsing", "File transfer", "Video call"], answer: "Email sending" },
+  { question: "11. Which is not a protocol?", options: ["USB", "TCP", "FTP", "UDP"], answer: "USB" },
+  { question: "12. What is bandwidth?", options: ["Data transfer capacity", "Speed", "Delay", "Signal strength"], answer: "Data transfer capacity" },
+  { question: "13. What is a firewall?", options: ["Security device", "Router", "Switch", "Modem"], answer: "Security device" },
+  { question: "14. What is ping used for?", options: ["Check connectivity", "Compress data", "Encrypt data", "Backup files"], answer: "Check connectivity" },
+  { question: "15. IPv4 address size is?", options: ["32 bits", "64 bits", "128 bits", "16 bits"], answer: "32 bits" },
+  { question: "16. What is latency?", options: ["Delay", "Speed", "Security", "Memory"], answer: "Delay" },
+  { question: "17. What does FTP stand for?", options: ["File Transfer Protocol", "Fast Track Protocol", "First Time Packet", "Free Text Processor"], answer: "File Transfer Protocol" },
+  { question: "18. Which device boosts signal?", options: ["Repeater", "Router", "Bridge", "Modem"], answer: "Repeater" },
+  { question: "19. Which is the top OSI layer?", options: ["Application", "Transport", "Network", "Session"], answer: "Application" },
+  { question: "20. What is a subnet?", options: ["Subsection of IP network", "Small PC", "Modem", "Network switch"], answer: "Subsection of IP network" }
+];

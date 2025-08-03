@@ -1,0 +1,22 @@
+const questions = [
+  { question: "What does CSS stand for?", options: ["Creative Style Sheets", "Cascading Style Sheets", "Computer Style Sheets", "Colorful Style Sheets"], answer: "Cascading Style Sheets" },
+  { question: "Which property is used to change the text color?", options: ["color", "font-color", "text-color", "background-color"], answer: "color" },
+  { question: "How do you insert a comment in CSS?", options: ["// this is a comment", "/* this is a comment */", "<!-- this is a comment -->", "# this is a comment"], answer: "/* this is a comment */" },
+  { question: "Which property is used to change the background color?", options: ["color", "background-color", "bgcolor", "back-color"], answer: "background-color" },
+  { question: "How do you select an element with id 'demo'?", options: [".demo", "#demo", "demo", "*demo"], answer: "#demo" },
+  { question: "How do you select all p elements inside a div?", options: ["div + p", "div > p", "div p", "div.p"], answer: "div p" },
+  { question: "Which property is used to change font size?", options: ["text-size", "font-style", "font-size", "size"], answer: "font-size" },
+  { question: "Which CSS property controls the text alignment?", options: ["text-align", "alignment", "text-aligning", "align"], answer: "text-align" },
+  { question: "How do you make text bold in CSS?", options: ["font-weight: bold", "font: bold", "text-weight: bold", "bold: true"], answer: "font-weight: bold" },
+  { question: "What does the z-index property do?", options: ["Sets the zoom level", "Controls stacking order", "Sets padding", "Controls visibility"], answer: "Controls stacking order" },
+  { question: "Which unit is relative to the font-size of the element?", options: ["em", "px", "%", "rem"], answer: "em" },
+  { question: "Which property adds space inside an element?", options: ["margin", "padding", "border", "spacing"], answer: "padding" },
+  { question: "Which CSS property is used to set shadow on text?", options: ["text-shadow", "font-shadow", "shadow", "text-effect"], answer: "text-shadow" },
+  { question: "How do you make a list without bullets?", options: ["list-style: none", "list: none", "text-style: none", "bullet: none"], answer: "list-style: none" },
+  { question: "Which CSS property is used to change border color?", options: ["border-color", "color-border", "border-style", "outline-color"], answer: "border-color" },
+  { question: "Which value of position makes an element stay in place during scroll?", options: ["fixed", "absolute", "sticky", "relative"], answer: "fixed" },
+  { question: "Which property sets the space between letters?", options: ["letter-spacing", "text-spacing", "font-spacing", "spacing"], answer: "letter-spacing" },
+  { question: "What is the default position value of an element?", options: ["static", "relative", "absolute", "inherit"], answer: "static" },
+  { question: "How can you apply styles to multiple elements?", options: ["Separate selectors by comma", "Use * selector", "Chain selectors", "Use group class"], answer: "Separate selectors by comma" },
+  { question: "What does display: none do?", options: ["Hides the element", "Deletes the element", "Removes content", "Makes it visible"], answer: "Hides the element" }
+];

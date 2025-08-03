@@ -1,0 +1,22 @@
+const questions = [
+   { question: "What does HTML stand for?", options: ["Hyper Trainer Marking Language", "Hyper Text Marketing Language", "Hyper Text Markup Language", "Hyper Text Markup Leveler"], answer: "Hyper Text Markup Language" },
+  { question: "Which tag is used to create a hyperlink in HTML?", options: ["<a>", "<link>", "<href>", "<hyperlink>"], answer: "<a>" },
+  { question: "Which HTML tag is used to display an image?", options: ["<img>", "<image>", "<pic>", "<src>"], answer: "<img>" },
+  { question: "What is the correct HTML element for inserting a line break?", options: ["<break>", "<br>", "<lb>", "<newline>"], answer: "<br>" },
+  { question: "Which tag is used for creating a table row in HTML?", options: ["<table>", "<tr>", "<td>", "<th>"], answer: "<tr>" },
+  { question: "What is the correct way to start an HTML document?", options: ["<html>", "<html><head>", "<!DOCTYPE html>", "<body>"], answer: "<!DOCTYPE html>" },
+  { question: "How can you make a numbered list?", options: ["<ul>", "<ol>", "<li>", "<list>"], answer: "<ol>" },
+  { question: "What tag is used to define an internal style sheet?", options: ["<css>", "<script>", "<style>", "<link>"], answer: "<style>" },
+  { question: "Which tag is used to define a list item?", options: ["<item>", "<li>", "<ul>", "<list>"], answer: "<li>" },
+  { question: "Which tag is used to define the largest heading?", options: ["<head>", "<heading>", "<h6>", "<h1>"], answer: "<h1>" },
+  { question: "What attribute is used to provide an alternative text for an image?", options: ["alt", "title", "src", "href"], answer: "alt" },
+  { question: "Which HTML tag is used to define a form?", options: ["<form>", "<input>", "<submit>", "<button>"], answer: "<form>" },
+  { question: "How do you create a checkbox in HTML?", options: ["<checkbox>", "<input type='checkbox'>", "<input type='check'>", "<check>"], answer: "<input type='checkbox'>" },
+  { question: "Which element defines navigation links?", options: ["<nav>", "<navigate>", "<a>", "<section>"], answer: "<nav>" },
+  { question: "What does the <title> tag do?", options: ["Sets a page title in the browser tab", "Adds a subtitle", "Defines a header", "Defines a paragraph"], answer: "Sets a page title in the browser tab" },
+  { question: "Which tag is used for a dropdown list?", options: ["<input type='dropdown'>", "<select>", "<option>", "<list>"], answer: "<select>" },
+  { question: "Which HTML tag is used to play video files?", options: ["<media>", "<video>", "<play>", "<movie>"], answer: "<video>" },
+  { question: "How do you create a radio button in HTML?", options: ["<input type='radio'>", "<radio>", "<input type='radiobutton'>", "<input radio>"], answer: "<input type='radio'>" },
+  { question: "Which tag is used for line division or section?", options: ["<div>", "<span>", "<section>", "<break>"], answer: "<div>" },
+  { question: "Which tag is used to emphasize text (italic)?", options: ["<em>", "<i>", "<italics>", "<italic>"], answer: "<em>" }
+];

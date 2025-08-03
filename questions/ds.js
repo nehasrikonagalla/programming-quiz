@@ -1,0 +1,22 @@
+const questions = [
+  { question: "1. What is a data structure?", options: ["Storage format", "Programming language", "Compiler", "Interpreter"], answer: "Storage format" },
+  { question: "2. Which of the following is a linear data structure?", options: ["Array", "Tree", "Graph", "Heap"], answer: "Array" },
+  { question: "3. Which data structure uses LIFO?", options: ["Stack", "Queue", "Array", "Tree"], answer: "Stack" },
+  { question: "4. Which data structure uses FIFO?", options: ["Queue", "Stack", "Tree", "Graph"], answer: "Queue" },
+  { question: "5. Which data structure is best for recursion?", options: ["Queue", "Stack", "Tree", "Array"], answer: "Stack" },
+  { question: "6. A binary tree has maximum how many children?", options: ["2", "3", "4", "1"], answer: "2" },
+  { question: "7. What is the worst case time for linear search?", options: ["O(n)", "O(log n)", "O(1)", "O(n^2)"], answer: "O(n)" },
+  { question: "8. What is the complexity of binary search?", options: ["O(log n)", "O(n)", "O(n log n)", "O(1)"], answer: "O(log n)" },
+  { question: "9. Which is not a self-balancing tree?", options: ["AVL", "Red-Black", "Binary Tree", "Splay Tree"], answer: "Binary Tree" },
+  { question: "10. Which is used to implement recursion?", options: ["Stack", "Queue", "List", "Heap"], answer: "Stack" },
+  { question: "11. Which of the following has fast insertion and deletion at both ends?", options: ["Deque", "Stack", "Array", "Tree"], answer: "Deque" },
+  { question: "12. What is a graph?", options: ["Set of nodes and edges", "Tree", "List of arrays", "Array of trees"], answer: "Set of nodes and edges" },
+  { question: "13. Which is not a type of linked list?", options: ["Circular", "Singly", "Doubly", "Trinary"], answer: "Trinary" },
+  { question: "14. What is the best case complexity of bubble sort?", options: ["O(n)", "O(n^2)", "O(log n)", "O(n log n)"], answer: "O(n)" },
+  { question: "15. Which traversal is used for expression trees?", options: ["Postorder", "Inorder", "Preorder", "Level order"], answer: "Postorder" },
+  { question: "16. What is hashing used for?", options: ["Fast data retrieval", "Sorting", "Balancing", "Traversal"], answer: "Fast data retrieval" },
+  { question: "17. What is the height of a tree?", options: ["Longest path from root to leaf", "Number of nodes", "Level count", "Depth of root"], answer: "Longest path from root to leaf" },
+  { question: "18. What is the space complexity of an adjacency matrix?", options: ["O(n^2)", "O(n)", "O(1)", "O(n log n)"], answer: "O(n^2)" },
+  { question: "19. Which is the fastest sorting algorithm in average case?", options: ["Quick Sort", "Bubble Sort", "Selection Sort", "Insertion Sort"], answer: "Quick Sort" },
+  { question: "20. What is a heap?", options: ["Complete binary tree", "Stack", "Sorted array", "Unordered list"], answer: "Complete binary tree" }
+];

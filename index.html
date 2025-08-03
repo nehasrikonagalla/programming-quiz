@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(-45deg, #6a11cb, #2575fc, #ff758c, #ff7eb3);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      width: 90%;
+      max-width: 500px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-size: 1rem;
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      color: #fff;
+    }
+
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 10px;
+      font-size: 1rem;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-sizing: border-box;
+    }
+
+    button.start-btn {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button.start-btn:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      input[type="text"],
+      select {
+        font-size: 0.95rem;
+      }
+
+      button.start-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to the Quiz App</h1>
+    <form onsubmit="startQuiz(event)">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="section">Section:</label>
+      <input type="text" id="section" required>
+
+      <label for="team">Team Name:</label>
+      <input type="text" id="team" required>
+
+      <label for="topic">Select Quiz Topic:</label>
+      <select id="topic" required>
+        <option value="">--Choose Topic--</option>
+        <option value="c">C Language</option>
+        <option value="cpp">C++</option>
+        <option value="java">Java</option>
+        <option value="python">Python</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+        <option value="dbms">DBMS</option>
+        <option value="ds">Data Structures</option>
+        <option value="os">Operating Systems</option>
+        <option value="cn">Computer Networks</option>
+      </select>
+
+      <button type="submit" class="start-btn">Start Quiz</button>
+    </form>
+  </div>
+
+  <script>
+    function startQuiz(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value;
+      const section = document.getElementById('section').value;
+      const team = document.getElementById('team').value;
+      const topic = document.getElementById('topic').value;
+
+      if (name && section && team && topic) {
+        localStorage.setItem("studentName", name);
+        localStorage.setItem("section", section);
+        localStorage.setItem("teamName", team);
+        localStorage.setItem("quizTopic", topic);
+        window.location.href = "quiz.html";
+      }
+    }
+  </script>
+</body>
+</html>

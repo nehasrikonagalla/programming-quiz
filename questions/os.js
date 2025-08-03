@@ -1,0 +1,22 @@
+const questions = [
+  { question: "1. What is an operating system?", options: ["System software", "Hardware", "Application software", "Compiler"], answer: "System software" },
+  { question: "2. Which of the following is not an OS?", options: ["Windows", "Linux", "Oracle", "MacOS"], answer: "Oracle" },
+  { question: "3. What is the function of an OS?", options: ["Manage resources", "Compile code", "Debug code", "Design UI"], answer: "Manage resources" },
+  { question: "4. What is a process?", options: ["Running program", "File", "Thread", "Input"], answer: "Running program" },
+  { question: "5. What is deadlock?", options: ["Blocked process", "Multitasking", "Scheduling", "Interrupt"], answer: "Blocked process" },
+  { question: "6. What is context switching?", options: ["Switching CPU from one process to another", "Restarting OS", "Opening application", "Pausing a thread"], answer: "Switching CPU from one process to another" },
+  { question: "7. Which is not a process state?", options: ["Running", "Waiting", "Ready", "Destroyed"], answer: "Destroyed" },
+  { question: "8. Round robin is which type of scheduling?", options: ["Preemptive", "Non-preemptive", "Random", "Batch"], answer: "Preemptive" },
+  { question: "9. What is a thread?", options: ["Lightweight process", "Compiler", "File", "Queue"], answer: "Lightweight process" },
+  { question: "10. What is the main memory?", options: ["RAM", "ROM", "HDD", "Cache"], answer: "RAM" },
+  { question: "11. What is virtual memory?", options: ["Memory on disk", "RAM", "ROM", "Register"], answer: "Memory on disk" },
+  { question: "12. What is paging?", options: ["Memory management", "CPU scheduling", "Process communication", "Interrupt handling"], answer: "Memory management" },
+  { question: "13. What is a semaphore?", options: ["Synchronization tool", "Scheduler", "Memory unit", "Storage"], answer: "Synchronization tool" },
+  { question: "14. What is the use of system calls?", options: ["Interface between OS and user", "Debugging", "Encryption", "File compression"], answer: "Interface between OS and user" },
+  { question: "15. What is the kernel?", options: ["Core part of OS", "Application", "Memory unit", "Software"], answer: "Core part of OS" },
+  { question: "16. What is spooling?", options: ["Buffering", "Scheduling", "Interrupt", "Multitasking"], answer: "Buffering" },
+  { question: "17. Which of these is not a scheduling algorithm?", options: ["FCFS", "SJF", "RR", "TCP"], answer: "TCP" },
+  { question: "18. Swapping is used in?", options: ["Memory management", "Disk management", "Process scheduling", "Security"], answer: "Memory management" },
+  { question: "19. Which OS is open source?", options: ["Linux", "Windows", "MacOS", "DOS"], answer: "Linux" },
+  { question: "20. What does CPU scheduling improve?", options: ["CPU utilization", "Disk space", "Network speed", "Power supply"], answer: "CPU utilization" }
+];

@@ -1,0 +1,22 @@
+const questions = [
+  { question: "What does DBMS stand for?", options: ["Data Base Management System", "Data Basic Management System", "Database Managing Software", "Data Build Management System"], answer: "Data Base Management System" },
+  { question: "Which of the following is a type of DBMS?", options: ["Hierarchical", "Network", "Relational", "All of the above"], answer: "All of the above" },
+  { question: "Which command is used to remove all records from a table?", options: ["DELETE", "REMOVE", "DROP", "TRUNCATE"], answer: "TRUNCATE" },
+  { question: "Which keyword is used to sort the result-set in SQL?", options: ["SORT BY", "ORDER BY", "GROUP BY", "ARRANGE BY"], answer: "ORDER BY" },
+  { question: "Which of the following is a valid SQL statement?", options: ["SELECT * FROM students;", "GET ALL FROM students;", "CHOOSE * FROM students;", "PICK ALL FROM students;"], answer: "SELECT * FROM students;" },
+  { question: "What is a primary key?", options: ["A unique identifier", "A foreign key", "A duplicate value", "None"], answer: "A unique identifier" },
+  { question: "Which command is used to insert data into a table?", options: ["INSERT INTO", "ADD TO", "INCLUDE", "FILL IN"], answer: "INSERT INTO" },
+  { question: "What does SQL stand for?", options: ["Structured Query Language", "Standard Question Language", "Simple Query Language", "Structured Question Logic"], answer: "Structured Query Language" },
+  { question: "What is the function of the WHERE clause?", options: ["To filter records", "To join tables", "To group rows", "To add records"], answer: "To filter records" },
+  { question: "Which of these is not a type of join in SQL?", options: ["INNER JOIN", "LEFT JOIN", "TOP JOIN", "FULL OUTER JOIN"], answer: "TOP JOIN" },
+  { question: "Which normal form removes partial dependency?", options: ["1NF", "2NF", "3NF", "BCNF"], answer: "2NF" },
+  { question: "Which keyword is used to eliminate duplicates in SQL?", options: ["UNIQUE", "DISTINCT", "DIFFERENT", "NO DUPLICATE"], answer: "DISTINCT" },
+  { question: "What is a foreign key?", options: ["A reference to another table's primary key", "A primary key", "A unique column", "None of the above"], answer: "A reference to another table's primary key" },
+  { question: "Which operation combines rows from two or more tables?", options: ["JOIN", "MERGE", "UNION", "INTERSECT"], answer: "JOIN" },
+  { question: "Which clause groups rows with the same values?", options: ["GROUP BY", "ORDER BY", "WHERE", "HAVING"], answer: "GROUP BY" },
+  { question: "Which one is a DDL command?", options: ["CREATE", "INSERT", "SELECT", "UPDATE"], answer: "CREATE" },
+  { question: "Which command is used to delete a table?", options: ["DROP", "DELETE", "REMOVE", "CLEAR"], answer: "DROP" },
+  { question: "Which key uniquely identifies a record in a table?", options: ["Primary key", "Foreign key", "Candidate key", "Super key"], answer: "Primary key" },
+  { question: "Which language is used to define database structure?", options: ["DDL", "DML", "DCL", "TCL"], answer: "DDL" },
+  { question: "Which SQL clause is used to fetch only matching records from two tables?", options: ["JOIN", "UNION", "INTERSECT", "EXCEPT"], answer: "JOIN" }
+];
